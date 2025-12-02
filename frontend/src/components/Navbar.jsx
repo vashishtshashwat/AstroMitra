@@ -13,6 +13,8 @@ const Navbar = () => {
                     <Link to="/" className="text-gray-300 hover:text-starlight-gold transition-colors">Home</Link>
                     <Link to="/horoscope" className="text-gray-300 hover:text-starlight-gold transition-colors">Horoscope</Link>
                     <Link to="/compatibility" className="text-gray-300 hover:text-starlight-gold transition-colors">Compatibility</Link>
+                    <Link to="/chat" className="text-gray-300 hover:text-starlight-gold transition-colors">Chat</Link>
+                    <Link to="/profile" className="text-gray-300 hover:text-starlight-gold transition-colors">Profile</Link>
                 </div>
 
                 <div className="flex items-center space-x-4">

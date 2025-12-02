@@ -56,7 +56,7 @@ const Onboarding = () => {
 
     const handleSubmit = () => {
         setIsSubmitting(true);
-        // Simulate API call
+        
         setTimeout(() => {
             console.log('Submitted Data:', userData);
             setIsSubmitting(false);

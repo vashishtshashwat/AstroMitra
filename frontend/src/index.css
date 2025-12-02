@@ -79,3 +79,42 @@ body {
     border-color: var(--color-starlight-gold);
     outline: none;
 }
+
+.hand {
+    position: absolute;
+    left: 50%;
+    /* center horizontally relative to parent */
+    top: 40%;
+    /* adjust vertical center */
+    width: 200px;
+    /* adjust image size */
+    transform-origin: -120px 50%;
+    /* radius = 120px; pivot left of image */
+    will-change: transform;
+    animation: hand-orbit 6s linear infinite;
+    z-index: 10;
+}
+
+@keyframes hand-orbit {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.animate-spin-slow {
+    animation: spin-slow 20s linear infinite;
+}
+
+@keyframes spin-slow {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}

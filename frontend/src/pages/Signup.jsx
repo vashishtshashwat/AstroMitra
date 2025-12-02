@@ -16,9 +16,9 @@ const Signup = () => {
 
     const handleSubmit = (e) => {
         e.preventDefault();
-        // TODO: Implement actual signup logic
+        
         console.log('Signup data:', formData);
-        // Always navigate to onboarding as a user
+        
         navigate('/onboarding');
     };
 
